@@ -1,0 +1,6 @@
+praw==7.7.1
+anthropic==0.39.0
+flask==3.0.3
+python-dotenv==1.0.1
+requests==2.32.3
+apscheduler==3.10.4
